@@ -1,0 +1,15 @@
+# Secretos, pesos de modelos y logs sensibles (NUNCA subir al repositorio)
+.env
+.env.local
+models/
+*.bin
+*.xml
+*.safetensors
+*.gguf
+*.onnx
+logs/
+*.jsonl
+__pycache__/
+*.py[cod]
+.venv/
+venv/

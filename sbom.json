@@ -1,0 +1,40 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-19T02:32:36.642844+00:00",
+    "component": {
+      "type": "application",
+      "name": "veritalent-local",
+      "version": "1.0.0",
+      "description": "Agente local offline-capable de triaje ciego y auditoría LFT con OpenVINO GenAI"
+    }
+  },
+  "components": [
+    {
+      "type": "library",
+      "name": "openvino-genai",
+      "version": "2025.0.0",
+      "purl": "pkg:pypi/openvino-genai@2025.0.0"
+    },
+    {
+      "type": "library",
+      "name": "openvino",
+      "version": "2025.0.0",
+      "purl": "pkg:pypi/openvino@2025.0.0"
+    },
+    {
+      "type": "library",
+      "name": "psutil",
+      "version": "7.2.2",
+      "purl": "pkg:pypi/psutil@7.2.2"
+    },
+    {
+      "type": "library",
+      "name": "PyYAML",
+      "version": "6.0.3",
+      "purl": "pkg:pypi/PyYAML@6.0.3"
+    }
+  ]
+}

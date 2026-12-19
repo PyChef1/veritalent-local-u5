@@ -1,0 +1,17 @@
+# POLITICA BLOQUEADA (INMUTABLE — solo modificable por Seguridad/Legal con firma)
+policy_tier: locked
+version: "1.0.0"
+network:
+  bind_host: "127.0.0.1"           # Prohibido enlazar a 0.0.0.0
+  egress_mode: "deny_all"          # Guardia de salida bloquea tráfico externo en ejecución
+  allowed_egress_domains: []       # Lista vacía en modo offline-capable
+privacy:
+  allow_raw_pii_in_logs: false
+  redact_curp_rfc_email: true
+governance:
+  require_hitl_before_offer: true  # Ninguna oferta se libera sin firma humana
+  allow_shell_execution: false
+  allow_dynamic_code_eval: false
+runtime:
+  allowed_devices: ["CPU"]
+  max_context_tokens: 4096

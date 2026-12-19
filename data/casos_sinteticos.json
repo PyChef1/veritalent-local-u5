@@ -1,0 +1,41 @@
+{
+  "vacantes": {
+    "VAC-001": {
+      "puesto": "Ingeniero de Datos Sr",
+      "exp_min_anios": 4,
+      "habilidades_clave": ["python", "sql", "etl", "cloud"],
+      "banda_min_mxn": 48000,
+      "banda_max_mxn": 62000,
+      "modalidad": "Hibrido"
+    },
+    "VAC-003": {
+      "puesto": "Desarrollador Backend Python",
+      "exp_min_anios": 3,
+      "habilidades_clave": ["python", "fastapi", "postgresql", "git"],
+      "banda_min_mxn": 42000,
+      "banda_max_mxn": 55000,
+      "modalidad": "Remoto"
+    }
+  },
+  "festivos_mx_2026_art74": {
+    "2026-01-01": "Año Nuevo",
+    "2026-02-02": "Día de la Constitución",
+    "2026-03-16": "Natalicio de Benito Juárez",
+    "2026-05-01": "Día del Trabajo",
+    "2026-09-16": "Día de la Independencia",
+    "2026-11-16": "Revolución Mexicana",
+    "2026-12-25": "Navidad"
+  },
+  "expediente_demo_sintetico": {
+    "candidate_id_ciego": "ANON-SYN-501",
+    "vacancy_id": "VAC-001",
+    "anios_experiencia": 5,
+    "habilidades": ["python", "sql", "etl", "cloud"],
+    "salario_propuesto_mxn": 54000,
+    "periodo_prueba_dias": 30,
+    "vacaciones_dias": 12,
+    "aguinaldo_dias": 15,
+    "incluye_clausula_nom037": false,
+    "fecha_ingreso_iso": "2026-11-02"
+  }
+}

@@ -1,0 +1,16 @@
+# POLITICA AJUSTABLE (configurable por el área de RRHH sin romper controles soberanos)
+policy_tier: configurable
+version: "1.0.0"
+hr_thresholds:
+  min_technical_score: 75
+  salario_minimo_mensual_mxn: 8480.0
+  max_periodo_prueba_general_dias: 30
+  min_vacaciones_anio1_dias: 12
+  min_aguinaldo_dias: 15
+inference:
+  max_new_tokens: 96
+  temperature: 0.1
+  top_p: 0.9
+audit:
+  log_file: "logs/audit.jsonl"
+  include_latency_metrics: true

@@ -1,0 +1,4 @@
+openvino-genai==2025.0.0
+openvino==2025.0.0
+psutil==7.2.2
+PyYAML==6.0.3
